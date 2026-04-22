@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cllig3fafj1tb"]
+
+[ext_resource type="Script" uid="uid://chix5oxa3veso" path="res://scripts/main.gd" id="1"]
+[ext_resource type="Script" uid="uid://yvgdi7g41o6i" path="res://scripts/drawer.gd" id="2"]
+[ext_resource type="FontFile" uid="uid://cm0tpnhfhgq6x" path="res://fonts/JBMono-Regular.ttf" id="3_sugp2"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jyhfs"]
+font = ExtResource("3_sugp2")
+
+[node name="Main" type="Node2D" unique_id=1512050282]
+script = ExtResource("1")
+detection_fps = 60.0
+
+[node name="CameraPreview" type="TextureRect" parent="." unique_id=1989836747]
+stretch_mode = 5
+
+[node name="Skeleton" type="CanvasLayer" parent="." unique_id=384212882]
+
+[node name="Drawer" type="Control" parent="Skeleton" unique_id=24709339]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1540804620]
+
+[node name="StatusLabel" type="Label" parent="UI" unique_id=804266167]
+offset_left = 20.0
+offset_top = 60.0
+offset_right = 1072.0
+offset_bottom = 140.0
+text = "Initializing..."
+label_settings = SubResource("LabelSettings_jyhfs")

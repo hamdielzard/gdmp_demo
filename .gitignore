@@ -1,0 +1,13 @@
+# macOS relevant
+.DS_Store
+.DS_Store?
+.Spotlight-V100
+
+# builds
+builds/
+
+# Godot specific
+.godot/
+export.cfg
+export_credentials.cfg
+*.tmp
